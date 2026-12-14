@@ -1,0 +1,1 @@
+CTRL+G: FG experimental (GDI, F10). CTRL+M: debug. FG OFF por padrao. Um intermediario por par elegivel, antes do quadro atual; pode saltar quadros originais. Sem garantia de 60 FPS distintos. Teste 360p OFF/ON, mesma rota. Envie framegen.csv, gpu-profiler.csv, capture-gdi.csv. Compilacao Windows pendente.

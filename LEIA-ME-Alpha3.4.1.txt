@@ -1,0 +1,2 @@
+Alpha 3.4.1
+Execute DRIVER-TOOLKIT.bat como administrador. Opcao 4 primeiro: auditoria e exportacao REG, sem escrita no registro. Envie gpu-policy-*.txt. Opcao 5 opcional cria plano separado com minimo CPU AC 5%; opcao 6 reativa plano anterior. Nao modifica driver, DLL, SYS, INF ou seguranca global. Nao testado em Windows. Interface e motor inalterados.

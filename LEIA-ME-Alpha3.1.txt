@@ -1,0 +1,2 @@
+Alpha 3.1 - Low Latency experimental
+DXGI SetMaximumFrameLatency(1) no dispositivo CHEFIM apenas. Falha mantem comportamento original. Teste A normal, B TESTAR-LATENCIA-ORIGINAL.bat. Mesma nitidez, percurso, resolucao, FG e F5. framegen.csv registra idade desde timestamp interno ate retorno de Present, nao latencia de entrada ou exibicao. WGC timestamp e instante de coleta, GDI instante de captura. Mouse, shaders, pacing e protecao inalterados. Compilar no Windows.

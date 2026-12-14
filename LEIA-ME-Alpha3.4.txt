@@ -1,0 +1,1 @@
+Alpha 3.4 - Driver Toolkit separado. Execute Upscaler\DRIVER-TOOLKIT.bat. Diagnostico somente leitura e exportacao opcional do pacote OEM Intel. Nenhuma alteracao de driver, energia, registro ou assinatura. Motor e interface continuam Alpha 3.3.2. Se politica PowerShell bloquear, nao desative protecoes; consulte administrador. Teste Windows pendente.

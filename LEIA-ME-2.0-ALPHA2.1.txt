@@ -1,0 +1,5 @@
+Alpha 2.1 - etapa incremental
+Ctrl+Alt+Esc encerra a captura; Esc livre.
+Botoes personalizados e filtro de janelas CHEFIM.
+Graficos ao vivo, retorno ao launcher e Direct2D ainda pendentes.
+Compile com COMPILAR-2.0.bat.

@@ -1,0 +1,3 @@
+CHEFIM v1.8.6 - Fullscreen experimental
+Compile em Upscaler/COMPILAR.bat. Use CAPTURAR-GDI.bat. F8 seleciona jogo em janela. F9 alterna tela cheia sem bordas; F2/F3/F4 selecionam 640x360, 960x540, 1366x768. F6/F7/F10 limitam 30/45/60. ESC encerra. F5 alterna adaptive.
+Fallback automatico apos 5s sem imagem diferente; cenas estaticas podem disparar fallback. GDI pode falhar com jogo encoberto; entrada do mouse nao garantida. DXGI fullscreen bloqueado para evitar recursao. CSV inclui resolucao e fullscreen. Nao compilado no Windows. Preserve v1.8.5.

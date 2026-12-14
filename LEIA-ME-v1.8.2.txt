@@ -1,0 +1,1 @@
+Build de diagnostico: F9 desativado para evitar sobreposicao. F8 preservado. Limite inicial 30 FPS; F7 45, F10 60. Jogo minimizado pausa captura. CSV inclui draw_submit_ms e present_wait_ms (tempos CPU, nao GPU). Compile e teste GDI com janelas lado a lado. Envie CSV e console. Tela cheia ainda nao resolvida. Sem teste Windows.

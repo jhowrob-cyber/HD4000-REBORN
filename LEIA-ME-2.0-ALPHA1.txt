@@ -1,0 +1,8 @@
+CHEFIM 2.0 Alpha 1 - interface nativa experimental
+1. Abra Upscaler e execute COMPILAR-2.0.bat (MSVC e SDK ja instalados).
+2. Abra o jogo em modo janela. Execute CHEFIM-Performance-Engine.exe como administrador para ETW.
+3. Selecione a janela, configure e clique Iniciar no jogo. ESC encerra a sessao.
+A interface fecha antes de iniciar o motor para evitar consumo durante o jogo.
+Os atalhos e HUD originais continuam ativos. Graficos, perfis e Toolkit ainda nao implementados.
+O motor de renderizacao e shaders 1.9.9.2 foram preservados; apenas inicializacao foi integrada.
+Nao compilado nem testado no Windows nesta entrega. Mantenha a versao estavel separada.

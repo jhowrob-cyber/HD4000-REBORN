@@ -1,0 +1,1 @@
+GDI continua padrao. Ctrl+B tenta WGC. Build GCC usa fallback GDI; WGC exige MSVC e Windows SDK com C++/WinRT. Compile opcionalmente no Developer Command Prompt. WGC experimental nao testado; timeout 3s retorna GDI. CSV GDI bitblt nao mede WGC; nao compare zeros. FPS nativo e FG preservados.

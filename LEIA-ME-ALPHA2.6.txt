@@ -1,0 +1,1 @@
+Alpha 2.6: interface, slider de nitidez 0/0.5/1, perfis manuais por executavel em Chefim-profiles.ini. Motor e Safe Exit 2.5 intactos. FPS ao vivo continua no HUD. Compilar com COMPILAR-2.0.bat. Nao validado no Windows.

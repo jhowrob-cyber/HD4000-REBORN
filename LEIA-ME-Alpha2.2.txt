@@ -1,0 +1,1 @@
+Interface GDI: paineis arredondados e switches. FPS no launcher indisponivel antes da captura; HUD preservado. Sem graficos ao vivo ou retorno ao launcher nesta etapa. Compilacao Windows pendente.

@@ -1,0 +1,2 @@
+v1.8.3 - Performance diagnostics
+Preview interno 640x360, dois buffers swap chain, Present(0), pacing 1ms com limite 30/45/60. Pode haver tearing. CSV inclui pacing_wait_ms. F9 permanece desativado. Captura GDI/DXGI anterior preservada. Nao inclui captura em thread separada nem timestamps GPU. Teste lado a lado, mesma resolucao e cena. Compilar no Windows com GCC.

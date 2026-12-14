@@ -1,0 +1,7 @@
+CHEFIM v1.8.7 - GPU Profiler experimental
+Base: Capture-v1.8.6.1 (mouse fix).
+Compile em Upscaler/COMPILAR.bat e execute CAPTURAR-GDI.bat.
+F8 seleciona jogo; SHIFT+F9 fullscreen; F2/F3/F4 resolucao; F5 adaptive; F6/F7/F10 limite; ESC sair.
+GPU profiler amostra 1 em 4 draws, consultas D3D11 sem flush forcado. gpu_draw_ms mede intervalo GPU do draw, nao o jogo nem toda a GPU. Consultas invalidas ficam vazias. frame-intervals.csv mede intervalo CPU entre uploads GDI, nao latencia de entrada.
+Teste 60s em cada resolucao, limite 60, mesma rota e Adaptive OFF. Envie capture-gdi.csv, gpu-profiler.csv, frame-intervals.csv e console.
+Sem Frame Generation nesta versao. Sem compilacao Windows nesta entrega.

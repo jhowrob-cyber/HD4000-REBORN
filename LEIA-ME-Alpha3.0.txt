@@ -1,0 +1,7 @@
+Alpha 3.0 - Shader Cache inicial
+Base Alpha 2.9 original. Compile COMPILAR-2.0.bat.
+Cache DXBC em Upscaler/shader-cache, criado na primeira captura.
+Compare Shader cache MISS e HIT no capture-gdi-console.txt dentro do ZIP de diagnostico.
+Para limpar, feche CHEFIM e apague somente shader-cache.
+Cache apenas dos shaders CHEFIM, nao do jogo. Sem alteracoes de HLSL, mouse ou loop de renderizacao.
+Variantes e benchmark GPU ficam para proxima etapa.

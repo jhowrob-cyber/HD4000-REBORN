@@ -1,0 +1,5 @@
+CHEFIM HD4000 v1.8.5 - Adaptive Engine
+Compile Upscaler/COMPILAR.bat. Open game in window mode. Run CAPTURAR.bat, select game with F8.
+F5 toggles adaptive capture (default ON). F6/F7/F10 select 30/45/60 FPS. ESC exits. F9 remains disabled.
+Keep windows separate. CSV adds repeated, capture_limit, adaptive. Repeated counts exact identical captured bytes, not native game FPS. Capture rate adjusts every 5 seconds between 15 and selected limit based on GDI time.
+Windows compilation and runtime not validated. Compare F5 OFF and ON with identical game scene and resolution.

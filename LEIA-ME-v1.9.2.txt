@@ -1,0 +1,1 @@
+Frame pacing experimental: preserva apresentacao original apos interpolacao antes de consumir nova captura. F5 preservado com piso 30 em FG/60. CSV framegen inclui original_new, present_interval_ms, adaptive; profiler inclui fast_mode. GDI inalterado. Compilar no Windows. Testar mesmo mapa, F10, F5 ON, CTRL+G, CTRL+V LITE.

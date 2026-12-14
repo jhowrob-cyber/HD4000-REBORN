@@ -1,0 +1,2 @@
+Alpha 3.4.6 - monitor termico experimental
+Motor e Toolkit 3.4.5 intactos. Execute MONITOR-TERMICO.bat em outra janela antes do jogo. Ctrl+C para parar. Envie CSV thermal-* em driver-diagnostics e ZIP de captura separadamente. Frequencia CPU reportada pelo Windows, nao clock efetivo. ACPI nao e temperatura de nucleo. GPU MHz, watts e throttling indisponiveis neste coletor; campos vazios. Use ThrottleStop para temperatura real e interrompa a 90 C. Preserve a pasta driver-diagnostics da 3.4.5 para restaurar o perfil pela opcao 8; nao sobrescreva o backup. Sem teste Windows.

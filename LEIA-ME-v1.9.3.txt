@@ -1,0 +1,2 @@
+v1.9.3 experimental
+F5 ON + FG ON + F10: backpressure de captura quando existe imagem pendente. F5 OFF preserva politica anterior. Timestamp temporal agora usa conclusao da captura, nao upload. deferred_polls conta esperas de 2 ms, nao quadros perdidos. Shaders e fullscreen preservados. Compile no Windows e compare com v1.9.2.

@@ -1,0 +1,1 @@
+Alpha 1.8: limpeza apenas de sessoes CHEFIM-DXGI com PID inexistente; aviso RTSS sem encerrar processos. Logs adicionais existentes entram no ZIP ao sair da captura. Logs de testes anteriores podem estar presentes. Execute como administrador. Teste Windows pendente.

@@ -1,0 +1,20 @@
+﻿CHEFIM HD4000 v1.1
+Execute CHEFIM.bat como administrador, mesma conta do v1.0.
+1 diagnostico; 5 remove apenas variaveis globais conhecidas do mod, com backup; reinicie; 6 restaura.
+2 perfil gamer (se ja aplicado na v1.0, nao repita); 3 restaura backup v1.0/v1.1.
+9 amostra de RAM e CPU.
+JOGAR.bat: execute SEM administrador. Escolha perfil e EXE. Nao garante selecao de GPU; Mesa precisa estar instalado e a aplicacao precisa usar Mesa. Nao altera DLLs ou registros ICD.
+Nao altera driver, assinatura, BIOS, nem instala Mesa. Nao implementa upscaling, temperatura ou FPS.
+Teste o mesmo jogo e resolucao antes/depois. Scripts revisados estaticamente, nao executados no Windows.
+
+
+v1.2: mantenha os backups existentes em LocalAppData\ChefimHD4000. Nao reaplique o perfil se ja ativo. Opcao 7: coleta CPU/RAM e maior contador de motor 3D (quando disponivel, pode incluir outros adaptadores; nao e uso total da HD4000). Campo vazio = indisponivel. Opcao 8: guia manual de resolucao. Opcao 10: dxdiag. Nao mede FPS, frametime ou temperatura. Nao altera DirectX nem driver. Teste A/B na mesma cena e use contador FPS do jogo. Scripts nao testados no Windows.
+
+V1.3: opcao 11 compara limites AC 100/99/85 em plano temporario. FPS e temperatura informados manualmente. Opcao 12 recupera plano apos interrupcao. Nao altera driver. Teste na tomada.
+
+
+V1.4: opcao 13 audita energia e Turbo; opcao 14 registra sensores e FPS manualmente. Opcao 11 configura boost explicitamente nos planos temporarios. Feche ou desative o controle ativo do ThrottleStop antes do benchmark para evitar conflito. Nao desative protecoes. Pare a 90 C. Nao ha leitura automatica de temperatura nem alteracao de driver.
+
+V1.5: opcao 15 compara resolucoes configuradas manualmente no jogo. Shader experimental em Upscaler; nao integrado, nao compilado, nao injeta DLL. Nenhum upscaler ativo.
+
+V1.6: veja Upscaler/README.txt para compilar e testar o runtime DX11 independente.

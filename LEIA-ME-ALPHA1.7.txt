@@ -1,0 +1,1 @@
+Alpha 1.7: pacote diagnostico. Motor e monitor Alpha 1.6 intactos. Execute TESTAR-ETW-TOOLKIT.bat como administrador. Envie etw-toolkit.log, etw-sessoes.txt, etw-provedores.txt. Nenhuma sessao externa e encerrada. PresentMon nao incluido.

@@ -1,0 +1,1 @@
+Alpha 2.7: slider customizado 0/0.5/1, fundo opaco nos textos, tratamento de hotkey durante espera de frame. Perfis preservados. Compilar e testar no Windows.

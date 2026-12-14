@@ -1,0 +1,6 @@
+HD 4000 REBORN 2.0 Beta 1.0
+Feito por jhowrob. GitHub: https://github.com/jhowrob-cyber
+Colaboracao: ChatGPT - OpenAI.
+Agradecimentos: Microsoft Win32, DirectX, WGC, C++/WinRT (https://github.com/microsoft/cppwinrt); Intel hardware e driver.
+Projeto independente. Arte do mascote baseada na referencia fornecida pelo usuario; autoria original nao identificada.
+Compilar Upscaler/COMPILAR-2.0.bat. Motor e shaders inalterados. Interface inicial adaptada, nao replica integral do conceito. Preservar backup do registro da Alpha 3.4.5.

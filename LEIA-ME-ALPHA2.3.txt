@@ -1,0 +1,1 @@
+Alpha 2.3: fontes menores, retorno ao launcher apos captura, configuracoes mantidas entre sessoes. Testar duas capturas consecutivas e ZIPs. Compilacao Windows pendente.

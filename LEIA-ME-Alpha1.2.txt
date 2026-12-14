@@ -1,0 +1,1 @@
+Alpha 1.2: monitor original sem reinicializacoes, contagem ETW por PID e ZIP de diagnostico ao sair normalmente da interface (ESC). PowerShell nativo do Windows usado somente apos captura. Compile COMPILAR-2.0.bat e execute como administrador. Se ZIP falhar, envie logs individuais. FPS N/D nao e substituido por FPS de captura. Compilacao Windows ainda nao validada.

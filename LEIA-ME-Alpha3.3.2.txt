@@ -1,0 +1,2 @@
+Smart Quality Fix
+Quality fixo permanece padrao. Auto inicia Quality; Balanced apos 5s de nivel >=2 e FPS nativo <25; retorno apos 8s de nivel 0 e FPS >=28. Minimo 10s entre trocas. Sem dados validos, conserva modo e zera temporizadores. Logs: Smart Quality switch. Protecao FPS independente e inalterada. Compilar com COMPILAR-2.0.bat. Testar Quality e Auto no mesmo percurso. Windows ainda nao testado.

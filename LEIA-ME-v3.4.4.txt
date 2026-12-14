@@ -1,0 +1,1 @@
+Teste experimental: opcao 7 altera somente PowerGpsAggressivenessLevel de 1 para 2 apos backup e confirmacao. Opcao 8 restaura 1. Reinicie apos cada alteracao. Nao altere permissoes. Compare mesmo jogo, rota e configuracoes. Efeito desconhecido. Script nao testado no Windows.

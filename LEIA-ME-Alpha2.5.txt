@@ -1,0 +1,1 @@
+Safe Exit: Ctrl+Alt+Esc ou Ctrl+Shift+F12. Hotkeys registradas com fallback polling. Overlay ocultado antes da limpeza. Se a thread estiver bloqueada, os atalhos podem nao responder. Compilacao Windows pendente.

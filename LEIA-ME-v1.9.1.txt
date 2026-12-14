@@ -1,0 +1,1 @@
+CTRL+G FG; CTRL+V alterna LITE/BASE; F5 Adaptive preservado. LITE calcula vetores por bloco 8x8 em textura reduzida, depois interpola. GPU profiler inclui ambos os passes. Teste 360p e 540p, F10, Adaptive ON, mesmo mapa. Compare BASE/LITE. HUD mostra gerados/s. Agendador temporal e Adaptive nao alterados. Fonte experimental, compilacao Windows pendente.

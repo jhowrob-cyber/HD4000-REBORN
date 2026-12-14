@@ -1,0 +1,3 @@
+CHEFIM 1.9.5 experimental
+Extraia em nova pasta. Compile como antes.
+Para FPS nativo: baixe PresentMon CLI 1.x oficial em https://github.com/GameTechDev/PresentMon/releases (versao legada com -output_stdout, -process_id, -no_top). Renomeie o executavel para PresentMon.exe e coloque em Upscaler. Execute CAPTURAR-GDI.bat como administrador se ETW exigir. F8 seleciona PID do jogo. N/D indica ausencia de amostras; -1 no CSV. FPS nativo = chamadas Present da swapchain mais ativa, nao FPS exibido nem velocidade da fisica. Sem PresentMon, funciona normalmente. Smart OFF por padrao; Ctrl+A ativa. Smart usa limite 45 se FPS nativo abaixo de 22, senao limite manual (max 60); experimental, sem garantia de proteger FPS. GDI inalterado. Sem compilacao Windows nesta entrega.

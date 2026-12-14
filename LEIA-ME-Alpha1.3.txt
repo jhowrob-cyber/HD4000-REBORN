@@ -1,0 +1,1 @@
+Alpha 1.3: abre consumidor ETW e inicia thread antes de habilitar DXGI; nome de sessao unico; diagnostico de buffers e perdas. Teste GUI primeiro. Se N/D, feche e execute TESTAR-ETW-F8.bat como administrador, selecione jogo F8, Ctrl+B WGC, Ctrl+G FG, F10, Shift+F9. Envie ZIP de cada teste. Motor e shaders preservados. Compilacao Windows pendente.

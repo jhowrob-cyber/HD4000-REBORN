@@ -1,0 +1,1 @@
+Monitor separado durante captura, 2 Hz, 120 amostras reais. Alt+Tab para acessar quando possivel; Ctrl+Alt+Esc continua disponivel. Fechar monitor solicita parada. Sem alteracao de shaders. Compilar no Windows para validar.

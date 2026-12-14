@@ -1,0 +1,1 @@
+v1.9.8 experimental: GDI Triple DIB, elimina memcpy de quadro para vetor, preserva comparacao exata e ETW/protecao. DXGI legado permanece experimental, sem FG/fullscreen. WGC ainda nao implementado. Compilar e testar no Windows; se falhar, voltar a v1.9.7.

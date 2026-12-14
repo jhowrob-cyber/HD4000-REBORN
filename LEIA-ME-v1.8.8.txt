@@ -1,0 +1,11 @@
+CHEFIM HD4000 v1.8.8 - Temporal Buffer Engine
+Base: Capture.cpp enviado apos teste v1.8.7.
+GDI: duas texturas alternadas por upload distinto, sem CopyResource adicional.
+Render continua espacial, sem interpolacao ou aumento artificial de FPS.
+Timestamps steady_clock medem chegada ao consumidor, nao render nativo.
+Par temporal invalidado em mudancas de perfil e minimizacao.
+Fallback espacial se segunda textura falhar. DXGI continua sem historico temporal.
+Teste: COMPILAR.bat, CAPTURAR-GDI.bat, F8, F3, F10, SHIFT+F9.
+Movimente a camera por 60s; F2 e F4 por 60s cada; ESC.
+Enviar temporal-buffer.csv, gpu-profiler.csv, frame-intervals.csv, capture-gdi.csv e console.
+Fonte nao compilada neste ambiente Linux.

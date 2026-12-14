@@ -1,0 +1,2 @@
+CHEFIM 1.9.6 - ETW integrado experimental
+Nao precisa PresentMon.exe. Compile em Upscaler/COMPILAR.bat e execute CAPTURAR-GDI.bat como administrador. F8 seleciona o jogo. Monitor conta eventos DXGI Present_Start do PID selecionado, cadeia mais ativa. N/D sem eventos validos. Nao mede fisica nem quadros efetivamente exibidos. Windows 10 / HD4000 ainda nao testados. Smart OFF por padrao. GDI preservado. Logs framegen.csv e console.

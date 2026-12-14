@@ -1,0 +1,1 @@
+Compile COMPILAR-2.0.bat. Execute como administrador. Se FPS N/D persistir por 35 segundos, encerre e envie Upscaler/native-monitor.log e framegen.csv. ETW tenta novamente ate duas vezes; pode haver breve pausa durante reinicio. Motor e shaders preservados. Sem compilacao Windows neste ambiente.

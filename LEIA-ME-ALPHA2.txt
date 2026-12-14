@@ -1,0 +1,1 @@
+Alpha 2 - primeira etapa visual. Launcher ampliado, tema escuro e painel de orientacao. HUD existente continua exibindo dados ao vivo. Graficos integrados e painel persistente ainda pendentes. Capture.cpp, ETW, shaders e compilacao preservados da Alpha 1.8. Compile COMPILAR-2.0.bat. Teste em Windows necessario.

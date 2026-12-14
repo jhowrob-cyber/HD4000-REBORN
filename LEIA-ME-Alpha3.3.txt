@@ -1,0 +1,2 @@
+Alpha 3.3 - Image Quality experimental
+FG LITE: confidence reduzida em movimento com divergencia de cor entre amostra deslocada atual e pixel atual. Sem novas leituras de textura. Fallback original se compilacao falhar. TESTAR-QUALIDADE-ORIGINAL.bat para A/B. Mesmo percurso, nitidez 0, WGC, F5 ON, FG LITE, 60 FPS. Compare rastros e fluidez. Sem alteracoes no mouse ou scheduler. Compilacao Windows pendente.

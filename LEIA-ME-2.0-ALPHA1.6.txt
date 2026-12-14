@@ -1,0 +1,2 @@
+Alpha 1.6 - ETW Isolation
+Motor, shaders e interface preservados. Monitor registra inicio/fim do consumidor e aguarda drenagem apos parar a sessao antes de fechar o handle. Teste ETL independente usa logman/tracerpt do Windows, sem instalar ferramentas. Execute TESTAR-ETW-INDEPENDENTE.bat como administrador primeiro, depois TESTAR-ETW-ARQUIVO.bat. Envie etl-diagnostico.log e chefim-etl-summary.txt (se existir). O teste ETL e diagnostico offline, nao fornece FPS ao HUD. PresentMon nao integrado nesta build. Compilacao Windows pendente.

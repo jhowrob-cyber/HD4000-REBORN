@@ -1,0 +1,2 @@
+Alpha 2.4 - Clean Launcher
+Compile com COMPILAR-2.0.bat. O executavel GUI usa subsistema Windows e nao abre console ao iniciar normalmente. A janela de captura fica oculta ate o primeiro quadro desenhado. Logs continuam em arquivo e ZIP. Modo de teste por argumentos tenta anexar ao console pai. Ctrl+Alt+Esc retorna ao launcher conforme Alpha 2.3. Compilacao e comportamento Windows ainda nao testados.

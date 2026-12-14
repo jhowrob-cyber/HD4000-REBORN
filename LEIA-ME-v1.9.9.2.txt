@@ -1,0 +1,5 @@
+CHEFIM v1.9.9.2 experimental
+F2/F3/F4: 640x360, 960x540, 1366x768. Fullscreen esticado sem barras. Ctrl+B WGC/GDI. Ctrl+G FG. Ctrl+P protecao. F5 adaptive. F10 60.
+Anti-ghosting: rejeicao por divergencia RGB e bordas em ambos shaders; pode repetir imagem atual em areas de baixa confianca. Pacing: descarta prazo vencido sem acumular atraso.
+Compile COMPILAR-WGC-MSVC.bat; execute CAPTURAR-GDI.bat como administrador. ETW erro 5: acesso negado.
+Sem compilacao Windows nesta entrega.

@@ -1,0 +1,2 @@
+Alpha 1.4 - ETW Buffer Fix experimental
+Buffers ETW 16-64 de 64 KiB. Filtro PID no provedor DXGI, fallback sem filtro se nao suportado. Diagnostico PID filter result. Motor grafico e shaders preservados. Compile no Windows e execute como administrador. Encerre com ESC e envie o ZIP de diagnostico.

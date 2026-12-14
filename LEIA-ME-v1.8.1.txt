@@ -1,0 +1,7 @@
+CHEFIM v1.8.1 experimental - GDI padrao.
+Compile em Upscaler/COMPILAR.bat. Abra jogo em janela, execute CAPTURAR.bat, selecione jogo com F8.
+F9: preview sem bordas (somente GDI), novamente restaura. Pode falhar se jogo nao renderizar quando coberto; ESC encerra. Nao encaminha mouse ao jogo.
+1/2/3: nitidez 0/50/100%. F6/F7/F10: limites aproximados 30/45/60.
+CAPTURAR-DXGI.bat: teste separado; fallback GDI em falha de inicializacao, aquisicao ou sobreposicao prolongada.
+CSV registra backend efetivo e limite. FPS de apresentacao, nao FPS do jogo.
+Fonte revisada, nao compilada no Windows. Overlay em titulo, nao sobre a imagem. Sem medicao GPU isolada ou quadros unicos.

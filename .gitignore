@@ -1,0 +1,7 @@
+# Build outputs; compiled release is distributed separately.
+*.obj
+*.res
+*.exe
+*.pdb
+*.ilk
+*.log

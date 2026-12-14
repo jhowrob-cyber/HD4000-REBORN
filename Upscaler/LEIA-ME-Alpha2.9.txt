@@ -1,0 +1,1 @@
+Alpha 2.9: painel integrado, historico 120 amostras, parar captura, amostragem GPU separada FG/original. Interface minimizada ao iniciar; Shift+F9 sai do overlay fullscreen, Alt+Tab retorna ao painel. Ctrl+Alt+Esc encerra. Sem teste Windows.

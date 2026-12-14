@@ -1,0 +1,1 @@
+Async GDI experimental. F9 desativado. F8 seleciona jogo; F6/F7/F10 limites 30/45/60. Capture FPS conta capturas bem sucedidas, nao imagens distintas. Upload FPS conta capturas enviadas. Present pode repetir imagens. DXGI legado. Nao compilado em Windows. BitBlt inclui GetDC/ReleaseDC/GdiFlush. Primeira amostra apos troca de limite pode misturar contadores.

@@ -1,0 +1,1 @@
+Alpha 3.3.1: Quality default (original 3.3), Balanced experimental, Performance 3.2, Auto uses native protection stage >=2 for Balanced. Auto restores Quality below stage 2. Select in launcher before capture. Original quality BAT overrides selection to Performance. Logs show selected and active shader. Windows compilation not tested.
