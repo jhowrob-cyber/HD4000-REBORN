@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-labelledby="title desc">
+  <title id="title">Tutorial para compilar o HD 4000 REBORN</title>
+  <desc id="desc">Quatro etapas: extrair o código-fonte, instalar a carga C++ e Windows SDK, abrir o prompt nativo x64, executar COMPILAR-2.0.bat e obter HD4000-REBORN.exe.</desc>
+  <rect width="1100" height="330" rx="22" fill="#06152b"/>
+  <text x="48" y="52" fill="#f4f8ff" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">Compile no Windows com MSVC x64</text>
+  <text x="48" y="81" fill="#a9bfdc" font-family="Segoe UI,Arial,sans-serif" font-size="15">Visual Studio Community ou Build Tools + Windows SDK</text>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="48" y="125" width="225" height="137" rx="16" fill="#0b2340" stroke="#1a4e7f"/>
+    <circle cx="78" cy="155" r="17" fill="#0878e7"/><text x="78" y="161" fill="#fff" text-anchor="middle" font-size="16" font-weight="700">1</text>
+    <text x="105" y="160" fill="#eff7ff" font-size="17" font-weight="700">Extraia</text>
+    <text x="69" y="198" fill="#b8cbe3" font-size="14">Descompacte o ZIP</text><text x="69" y="221" fill="#b8cbe3" font-size="14">Codigo-Fonte.</text>
+    <path d="M282 193h24m-8-8 8 8-8 8" fill="none" stroke="#24cbe4" stroke-width="3"/>
+    <rect x="313" y="125" width="225" height="137" rx="16" fill="#0b2340" stroke="#1a4e7f"/>
+    <circle cx="343" cy="155" r="17" fill="#0878e7"/><text x="343" y="161" fill="#fff" text-anchor="middle" font-size="16" font-weight="700">2</text>
+    <text x="370" y="160" fill="#eff7ff" font-size="17" font-weight="700">Instale C++</text>
+    <text x="334" y="198" fill="#b8cbe3" font-size="14">Desktop C++ + MSVC</text><text x="334" y="221" fill="#b8cbe3" font-size="14">x64 + Windows SDK.</text>
+    <path d="M547 193h24m-8-8 8 8-8 8" fill="none" stroke="#24cbe4" stroke-width="3"/>
+    <rect x="578" y="125" width="225" height="137" rx="16" fill="#0b2340" stroke="#1a4e7f"/>
+    <circle cx="608" cy="155" r="17" fill="#0878e7"/><text x="608" y="161" fill="#fff" text-anchor="middle" font-size="16" font-weight="700">3</text>
+    <text x="635" y="160" fill="#eff7ff" font-size="17" font-weight="700">Abra o prompt</text>
+    <text x="599" y="198" fill="#b8cbe3" font-size="14">X64 Native Tools</text><text x="599" y="221" fill="#b8cbe3" font-size="14">Command Prompt.</text>
+    <path d="M812 193h24m-8-8 8 8-8 8" fill="none" stroke="#24cbe4" stroke-width="3"/>
+    <rect x="843" y="125" width="210" height="137" rx="16" fill="#0b2340" stroke="#1a4e7f"/>
+    <circle cx="873" cy="155" r="17" fill="#0878e7"/><text x="873" y="161" fill="#fff" text-anchor="middle" font-size="16" font-weight="700">4</text>
+    <text x="900" y="160" fill="#eff7ff" font-size="17" font-weight="700">Compile</text>
+    <text x="864" y="198" fill="#7df4ff" font-size="13" font-family="Consolas,monospace">COMPILAR-2.0.bat</text><text x="864" y="225" fill="#54e6a8" font-size="13">HD4000-REBORN.exe</text>
+  </g>
+  <text x="48" y="299" fill="#89a4c8" font-family="Segoe UI,Arial,sans-serif" font-size="13">Passo a passo detalhado: docs/COMPILAR.md</text>
+</svg>
